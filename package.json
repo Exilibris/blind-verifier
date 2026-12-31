@@ -1,0 +1,26 @@
+{
+  "name": "blind-verifier",
+  "version": "0.1.0",
+  "private": true,
+  "description": "One agent works, a second checks, and the input schema of the checker has no place for earlier opinions.",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22.6" },
+  "scripts": {
+    "demo": "tsx src/demo.ts",
+    "eval": "tsx src/eval.ts",
+    "test": "tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "1.25.0",
+    "@langchain/core": "1.5.7",
+    "@langchain/langgraph": "1.8.2",
+    "tsx": "4.23.18",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "typescript": "7.1.2"
+  }
+}
